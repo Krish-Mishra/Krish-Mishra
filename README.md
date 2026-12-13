@@ -1,13 +1,13 @@
 # Hi there, I'm Krish 👋
 
-I'm a pre-final year Computer Engineering undergraduate at IET DAVV with a 9.02 CGPA. I have a proven track record in open-source development with over 30 merged Pull Requests and a strong foundation in problem-solving with 400+ Data Structures and Algorithms (DSA) solutions in Java. I enjoy architecting and delivering full-lifecycle applications across diverse domains, including iOS AI utilities, scalable web platforms, and Unity games.
+I'm a pre-final year Computer Engineering undergraduate at IET DAVV with a 9.02 CGPA. I have a proven track record in open-source development with over 30 merged Pull Requests and a strong foundation in problem-solving with 400+ Data Structures and Algorithms (DSA) solutions in Java. I enjoy architecting and delivering full-lifecycle applications across diverse domains, including ML models, iOS AI utilities, scalable web platforms, and Unity games.
 
 ## 🚀 About Me
 
-- 🔭 I’m currently working on **scalable web platforms, native iOS applications, and cross-platform development**
+- 🔭 I’m currently working on **scalable web platforms, ML tuning models, native iOS applications, and cross-platform development**
 - 🌱 I’m currently focusing on **algorithmic optimization and software architecture**
 - 👯 I’m looking to collaborate on **open-source projects (I'm an active contributor in GSSOC'26 and SSOC'26)**
-- 💬 Ask me about **Java, Data Structures and Algorithms, React, Node.js, or SwiftUI**
+- 💬 Ask me about **Java, Data Structures and Algorithms, Python, React, Node.js, or SwiftUI**
 - 📫 How to reach me: **rm25101980@gmail.com**
 
 ## 💻 Tech Stack & Tools
