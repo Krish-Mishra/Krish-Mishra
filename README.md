@@ -1,6 +1,6 @@
 # Hi there, I'm Krish 👋
 
-I'm a pre-final year Computer Engineering undergraduate at IET DAVV with a 9.02 CGPA. I have a proven track record in open-source development with over 25 merged Pull Requests and a strong foundation in problem-solving with 300+ Data Structures and Algorithms (DSA) solutions in Java. I enjoy architecting and delivering full-lifecycle applications across diverse domains, including iOS AI utilities, scalable web platforms, and Unity games.
+I'm a pre-final year Computer Engineering undergraduate at IET DAVV with a 9.02 CGPA. I have a proven track record in open-source development with over 30 merged Pull Requests and a strong foundation in problem-solving with 400+ Data Structures and Algorithms (DSA) solutions in Java. I enjoy architecting and delivering full-lifecycle applications across diverse domains, including iOS AI utilities, scalable web platforms, and Unity games.
 
 ## 🚀 About Me
 
